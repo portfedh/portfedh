@@ -26,7 +26,8 @@
 I'm a software engineer, living in Mexico City, with a background in real estate, and finance.  
 Currently focused on building full-stack applications using React, TypeScript, React Native, and Next.js.
 
-- 🔧 I’m currently working on: 
+- 🔧 I’m currently working on:
+    - The Data Platform for PMG at [BlackRock](https://www.blackrock.com/mx)
     - WhatsApp Chatbot for [Salsa Candela](https://www.salsa-candela.com)
  
 - 📚 I’m also learning:
