@@ -71,6 +71,12 @@ Currently focused on building full-stack applications using React, TypeScript, R
   <img alt="postgresql" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
 </p>
 
+### Cloud & Data
+<p align="center">
+  <img alt="snowflake" src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white">
+  <img alt="google cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white">
+</p>
+
 ### Misc
 <p align="center">
     <img src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=Jupyter&logoColor=white"/>
