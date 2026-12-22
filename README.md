@@ -6,11 +6,7 @@
       src="https://img.shields.io/static/v1?label=|&message=Website&color=5a5a5a&style=plastic&logo=react&logo-color=white"
     />
   </a>
-  <a href="https://www.linkedin.com/in/pablocruzlemini/" target="_blank">
-    <img
-      src="https://img.shields.io/static/v1?label=|&message=Linked-In&color=5a5a5a&style=plastic&logo=linkedin&logo-color=white"
-    />
-  </a>
+
   <a href="https://twitter.com/Portfedh" target="_blank">
     <img
       src="https://img.shields.io/static/v1?label=|&message=Twitter&color=5a5a5a&style=plastic&logo=twitter&logo-color=white"
@@ -23,24 +19,19 @@
   </a>
 </p>
 
-I'm a software engineer, living in Mexico City, with a background in real estate, and finance.  
+I'm a software engineer, with a background in real estate, and finance.  
 Currently focused on building full-stack applications using React, TypeScript, React Native, and Next.js.
 
-- 🔧 I’m currently working on:
-    - The Data Platform for PMG at [BlackRock](https://www.blackrock.com/mx)
-    - WhatsApp Chatbot for [Salsa Candela](https://www.salsa-candela.com)
  
 - 📚 I’m also learning:
    - Whatsapp API  
    - Snowflake
 
-- Checkout my [website](https://pablocruz.io/) for more information on my coding interests or my [upwork profile](https://www.upwork.com/freelancers/~019782e918ca619479)
+
   
-- 💬 Let's have a [coffeechat.](https://calendly.com/portfedh/cofee-chat)
 
 - 📫 You can also reach me at: portfedh@gmail.com
 
-🇲🇽 🇺🇦 🇵🇸
 
 ## Technologies
 
