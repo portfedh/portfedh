@@ -1,5 +1,3 @@
-<img src="BannerHeader.png" width="100%" />
-
 <p align="center">
   <a href="https://portfedh.github.io/" target="_blank">
     <img
